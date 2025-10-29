@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'models/models.dart';
-import 'screens/home_screen.dart';
+import 'screens/dashboard_screen.dart';
+import 'theme/app_theme.dart';
 
 void main() {
   runApp(const MyApp());
@@ -12,15 +12,10 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Assessment Master',
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(
-          seedColor: const Color(0xFFFF9800), // Orange
-          brightness: Brightness.light,
-        ),
-        useMaterial3: true,
-      ),
-      home: const HomeScreen(),
+      title: 'Assessment Master - Préparation aux Concours',
+      theme: AppTheme.lightTheme,
+      debugShowCheckedModeBanner: false,
+      home: const DashboardScreen(),
     );
   }
 }
